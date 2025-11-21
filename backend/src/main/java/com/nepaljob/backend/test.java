@@ -1,0 +1,16 @@
+//INSERT INTO data_entry_ward (id, name) VALUES ('1', 'Ward 1');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('2', 'Ward 2');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('3', 'Ward 3');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('4', 'Ward 4');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('5', 'Ward 5');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('6', 'Ward 6');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('7', 'Ward 7');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('8', 'Ward 8');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('9', 'Ward 9');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('10', 'Ward 10');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('11', 'Ward 11');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('12', 'Ward 12');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('13', 'Ward 13');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('14', 'Ward 14');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('15', 'Ward 15');
+//        INSERT INTO data_entry_ward (id, name) VALUES ('16', 'Ward 16');
