@@ -82,7 +82,7 @@ Full job description + apply button
 
 ### **6. Job Seeker Dashboard**
 Applied jobs, profile status, saved jobs  
-![Seeker Dashboard](./jobseekerList.png.png)
+![Seeker Dashboard](./jobseekerList.png)
 
 ### **7. Employer Dashboard**
 Posted jobs, applications overview  
@@ -102,5 +102,5 @@ Employers and job seekers view application statuses
 
 ---
 
-## 🗂️ Project Structure
+
 
